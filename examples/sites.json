@@ -1,0 +1,21 @@
+[
+  {
+    "title": "Roofangの小窝",
+    "url": "/",
+    "screenshot": "/img/banner.svg",
+    "avatar": "/img/avatar.jpg",
+    "description": "博客首页",
+    "category": [
+      "博客"
+    ]
+  },
+  {
+    "title": "Astro",
+    "url": "https://docs.astro.build/zh-cn/",
+    "screenshot": "/img/covers/2.svg",
+    "description": "Astro 中文文档",
+    "category": [
+      "文档"
+    ]
+  }
+]

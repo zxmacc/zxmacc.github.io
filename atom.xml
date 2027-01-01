@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Roofangの小窝</title>
+  <subtitle>Roofangs.com · 在读大学生</subtitle>
+  <icon>https://www.roofangs.com/img/logo.svg</icon>
+  <link href="https://www.roofangs.com/atom.xml" rel="self"/>
+  <link href="https://www.roofangs.com/"/>
+  <updated>2027-01-01T06:10:41.000Z</updated>
+  <id>https://www.roofangs.com/</id>
+  <author><name>Roofang</name></author>
+  <generator uri="https://astro.build/">Astro</generator>
+  <entry>
+    <title>Astro Butterfly 轻量魔改指南：4 个低侵入小改动</title>
+    <link href="https://www.roofangs.com/posts/7e3a9c4b/"/>
+    <id>https://www.roofangs.com/posts/7e3a9c4b/</id>
+    <published>2026-12-29T06:52:00.000Z</published>
+    <updated>2026-12-29T10:17:35.000Z</updated>
+    <summary type="text">记录本站在 nova1751/astro-butterfly 上做的 4 个小改动，包括纯 CSS 渐变背景、阅读进度条、顶栏文章标题与返回首页提示，以及无图时的文字封面。</summary>
+    <category term="笔记" scheme="https://www.roofangs.com/categories/"/>
+    <category term="Astro" scheme="https://www.roofangs.com/tags/Astro/"/>
+    <category term="Butterfly" scheme="https://www.roofangs.com/tags/Butterfly/"/>
+    <category term="魔改" scheme="https://www.roofangs.com/tags/%E9%AD%94%E6%94%B9/"/>
+    <category term="笔记" scheme="https://www.roofangs.com/tags/%E7%AC%94%E8%AE%B0/"/>
+  </entry>
+  <entry>
+    <title>Tag plugins plus</title>
+    <link href="https://www.roofangs.com/posts/f4c82d1a/"/>
+    <id>https://www.roofangs.com/posts/f4c82d1a/</id>
+    <published>2026-12-28T12:15:00.000Z</published>
+    <updated>2027-01-01T06:10:41.000Z</updated>
+    <summary type="text">本站外挂标签备忘，包含标签语法、参数及示例。</summary>
+    <category term="笔记" scheme="https://www.roofangs.com/categories/"/>
+    <category term="Astro" scheme="https://www.roofangs.com/tags/Astro/"/>
+    <category term="Butterfly" scheme="https://www.roofangs.com/tags/Butterfly/"/>
+    <category term="外挂标签" scheme="https://www.roofangs.com/tags/%E5%A4%96%E6%8C%82%E6%A0%87%E7%AD%BE/"/>
+  </entry>
+  <entry>
+    <title>Komari探针监控端Docker部署</title>
+    <link href="https://www.roofangs.com/posts/1a6b51b9/"/>
+    <id>https://www.roofangs.com/posts/1a6b51b9/</id>
+    <published>2026-07-01T07:40:05.000Z</published>
+    <updated>2026-07-01T08:40:05.000Z</updated>
+    <summary type="text">这篇文章介绍了Komari探针监控端在Docker中的部署原因，以及如何使用1Panel进行部署和配置，提到因国内访问不便而修改了镜像配置，使国内用户能够正常使用，并提及一些注意事项如网络模式、远程控制禁用等。</summary>
+    <category term="Docker" scheme="https://www.roofangs.com/categories/"/>
+    <category term="Komari" scheme="https://www.roofangs.com/tags/Komari/"/>
+    <category term="探针" scheme="https://www.roofangs.com/tags/%E6%8E%A2%E9%92%88/"/>
+    <category term="Docker" scheme="https://www.roofangs.com/tags/Docker/"/>
+    <category term="笔记" scheme="https://www.roofangs.com/tags/%E7%AC%94%E8%AE%B0/"/>
+  </entry>
+  <entry>
+    <title>Anzhiyu主题下waline样式修改</title>
+    <link href="https://www.roofangs.com/posts/eb50eef1/"/>
+    <id>https://www.roofangs.com/posts/eb50eef1/</id>
+    <published>2026-06-29T09:02:09.000Z</published>
+    <updated>2026-07-01T23:00:00.000Z</updated>
+    <summary type="text">前言 初次提交 修复了评论区表情选择会被挡住的问题 美化？（存疑） 参考了LiuShen&apos;s Blog评论区的样式 理论也适用于原版 Butterfly 主题（暂未做过测试） 1.样式引入 学习自Akilar的Custom Beautify 以 Anzhiyu 主题为例。可以在 博客目录\themes\anzhiyu\source\css\ 目录下新建 custom.css 文件，填入 样式 ，然…</summary>
+    <category term="waline" scheme="https://www.roofangs.com/categories/"/>
+    <category term="Anzhiyu" scheme="https://www.roofangs.com/tags/Anzhiyu/"/>
+    <category term="Butterfly" scheme="https://www.roofangs.com/tags/Butterfly/"/>
+    <category term="waline" scheme="https://www.roofangs.com/tags/waline/"/>
+  </entry>
+  <entry>
+    <title>让1panel的OpenResty显示CDN和访客的IP</title>
+    <link href="https://www.roofangs.com/posts/514166a2/"/>
+    <id>https://www.roofangs.com/posts/514166a2/</id>
+    <published>2024-02-27T01:50:04.000Z</published>
+    <updated>2024-02-27T01:50:04.000Z</updated>
+    <summary type="text">记录一下可以让OpenResty显示CDN的IP和访客的真实IP</summary>
+    <category term="笔记" scheme="https://www.roofangs.com/categories/"/>
+    <category term="1panel" scheme="https://www.roofangs.com/tags/1panel/"/>
+    <category term="OpenResty" scheme="https://www.roofangs.com/tags/OpenResty/"/>
+  </entry>
+  <entry>
+    <title>多吉云CDN自动刷新方案</title>
+    <link href="https://www.roofangs.com/posts/9a06f4c1/"/>
+    <id>https://www.roofangs.com/posts/9a06f4c1/</id>
+    <published>2023-06-07T03:10:16.000Z</published>
+    <updated>2023-06-07T03:10:16.000Z</updated>
+    <summary type="text">使用python脚本配合github让多吉云自动CDN刷新</summary>
+    <category term="笔记" scheme="https://www.roofangs.com/categories/"/>
+    <category term="CDN" scheme="https://www.roofangs.com/tags/CDN/"/>
+    <category term="多吉云" scheme="https://www.roofangs.com/tags/%E5%A4%9A%E5%90%89%E4%BA%91/"/>
+    <category term="python" scheme="https://www.roofangs.com/tags/python/"/>
+  </entry>
+</feed>

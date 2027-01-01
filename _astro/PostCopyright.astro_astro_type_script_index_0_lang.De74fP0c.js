@@ -1,0 +1,1 @@
+import{r as e}from"./store.CyoJ9FjK.js";var t=window;t.__rfCopyBound||(t.__rfCopyBound=!0,document.addEventListener(`click`,async t=>{let n=t.target?.closest(`[data-rf-copy]`);if(!n)return;let r=n.dataset.rfCopy||location.href;try{await navigator.clipboard.writeText(r),e(`文章链接已复制`)}catch{prompt(`复制文章链接`,r)}}));

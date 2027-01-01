@@ -1,0 +1,1 @@
+var e=new Map;function t(t){let n=e.get(t);return n||(n=new Promise((n,r)=>{let i=document.createElement(`link`);i.rel=`stylesheet`,i.href=t,i.setAttribute(`data-runtime-style`,``),i.onload=()=>n(),i.onerror=()=>{e.delete(t),i.remove(),r(Error(`Unable to load stylesheet: ${t}`))},document.head.append(i)}),e.set(t,n)),n}export{t};

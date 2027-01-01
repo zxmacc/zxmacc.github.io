@@ -1,0 +1,1 @@
+function e(e){let t=(Date.now()-e)/1e3,n=new Intl.RelativeTimeFormat(`zh-CN`,{numeric:`auto`});for(let[e,r]of[[`year`,31536e3],[`month`,2592e3],[`day`,86400],[`hour`,3600],[`minute`,60]])if(t>=r)return n.format(-Math.floor(t/r),e);return`刚刚`}export{e as t};
